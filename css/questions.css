@@ -11615,9 +11615,7 @@ img.lrn-loading-image-hidden {
 }
 
 .lrn-math-image-capture-tab.lrn-math-image-capture-tab--mobile {
-    height: 100%;
-    min-height: 0;
-    overflow-y: auto;
+    height: 280px;
 }
 
 .lrn-math-image-capture-tab.lrn-math-image-capture-tab--mobile .lrn-math-image-capture-unable-convert {
