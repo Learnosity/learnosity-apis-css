@@ -8918,6 +8918,87 @@ img.lrn-loading-image-hidden {
     display: none;
 }
 
+.lrn-math-text-alert {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    width: fit-content;
+    max-width: 100%;
+    border-radius: 4px;
+    padding: .7em .9em;
+    margin-top: .6em;
+    font-size: .9285714286em;
+    background-color: var(--lds-color--red-L300);
+    color: #333333;
+}
+
+.lrn-math-text-alert .lrn-math-text-alert-icon {
+    flex: 0 0 auto;
+    padding-right: .6em;
+    color: #920707;
+    height: 1.4em;
+    display: flex;
+    align-items: center;
+}
+
+.lrn-math-text-alert .lrn-math-text-alert-icon .lds-icon {
+    width: 1.1428571429em;
+    height: 1.1428571429em;
+    fill: currentColor;
+}
+
+.lrn-math-text-alert .lrn-math-text-alert-content {
+    flex: 1 1 auto;
+    line-height: 1.4em;
+}
+
+.lrn-math-text-alert-wrapper.lrn-math-text-alert-docked {
+    display: block;
+    clear: both;
+}
+
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled)>.lrn_math_editable {
+    position: relative;
+    padding-right: 1.6em;
+}
+
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled)>.lrn_math_editable:after {
+    content: "";
+    position: absolute;
+    right: .35em;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1em;
+    height: 1em;
+    background: url("../../images/exclamation-circle-red.svg") no-repeat center/contain;
+    pointer-events: none;
+}
+
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled) .lrn_bordered_mathinput,
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled) .lrn_bordered_mathinput:hover,
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled) .lrn_bordered_mathinput.lrn_focused {
+    border-color: var(--lds-color--red-M900);
+}
+
+.lrn.lrn_widget.lrn_multistepmath .lrn_textinput.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled) {
+    outline: 1px solid var(--lds-color--red-M900);
+    outline-offset: 2px;
+    border-radius: 2px;
+    padding-right: 1.6em;
+}
+
+.lrn.lrn_widget.lrn_multistepmath .lrn_textinput.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled):after {
+    content: "";
+    position: absolute;
+    right: .35em;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1em;
+    height: 1em;
+    background: url("../../images/exclamation-circle-red.svg") no-repeat center/contain;
+    pointer-events: none;
+}
+
 .lrn .lrn-polygons {
     position: relative;
 }
