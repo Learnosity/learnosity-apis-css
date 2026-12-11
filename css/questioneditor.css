@@ -5171,6 +5171,48 @@
     background-color: #41474f;
 }
 
+.lrn-qe .lrn-qe-ui .lrn-qe-math-text-error {
+    display: flex;
+    align-items: flex-start;
+    width: -moz-fit-content;
+    width: fit-content;
+    max-width: 100%;
+    margin-top: .5714285714em;
+    margin-bottom: .8571428571em;
+}
+
+.lrn-qe .lrn-qe-ui .lrn-qe-math-text-error-icon {
+    flex: 0 0 auto;
+    width: 1.15em;
+    height: 1.15em;
+    margin-top: .1em;
+    margin-right: .5714285714em;
+    fill: #dd002f;
+}
+
+.lrn-qe .lrn-qe-ui .lrn-qe-math-text-invalid .lrn_widget .lrn_response_input.lrn_bordered_mathinput {
+    position: relative;
+    padding-right: 1.8em;
+}
+
+.lrn-qe .lrn-qe-ui .lrn-qe-math-text-invalid .lrn_widget .lrn_response_input.lrn_bordered_mathinput,
+.lrn-qe .lrn-qe-ui .lrn-qe-math-text-invalid .lrn_widget .lrn_response_input.lrn_bordered_mathinput:hover,
+.lrn-qe .lrn-qe-ui .lrn-qe-math-text-invalid .lrn_widget .lrn_response_input.lrn_bordered_mathinput.lrn_focused {
+    border-color: #dd002f;
+}
+
+.lrn-qe .lrn-qe-ui .lrn-qe-math-text-invalid .lrn_widget .lrn_response_input.lrn_bordered_mathinput::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: .4em;
+    width: 1em;
+    height: 1em;
+    transform: translateY(-50%);
+    background: url("../../img/exclamation-circle-red.svg") no-repeat center/contain;
+    pointer-events: none;
+}
+
 .lrn-qe .lrn-qe-ui .lrn-qe-live-score-wrapper {
     display: inline-block;
     vertical-align: middle;
