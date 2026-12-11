@@ -925,7 +925,10 @@
 .lrn_widget .lrn_response.lrn_cloze .lrn_combobox .lrn-cloze-select-answer-icon:after,
 .lrn_player .lrn_btn.lrn_symbol>span>span:before,
 .lrn_qr.lrn_audio .lrn_btn.lrn_symbol>span>span:before,
-.lrn-math-text-alert .lrn-math-text-alert-icon:before,
+.lrn_widget .lrn_btn_drag.lrn_correct .lrn-dragdrop-answer-icon:after,
+.lrn_widget .lrn_btn_drag.lrn_incorrect .lrn-dragdrop-answer-icon:after,
+.lrn_widget .lrn_btn_sort.lrn_correct .lrn-dragdrop-answer-icon:after,
+.lrn_widget .lrn_btn_sort.lrn_incorrect .lrn-dragdrop-answer-icon:after,
 .lrn_widget.lrn_chemistry .lrn_response_wrapper .lrn_response_input_wrapper .lrn_response_input.lrn_incorrect:before,
 .lrn_widget.lrn_chemistry .lrn_response_wrapper .lrn_response_input_wrapper .lrn_response_input.lrn_correct:before,
 .lrn_widget.lrn_formulaV2 .lrn_response_wrapper .lrn_response_input_wrapper .lrn_response_input.lrn_incorrect:before,
@@ -4413,22 +4416,22 @@
     right: .4em;
 }
 
-.lrn_widget.lrn_association .lrn_btn_drag.lrn_valid:hover,
-.lrn_widget.lrn_association .lrn_btn_sort.lrn_valid:hover,
-.lrn_widget.lrn_clozeassociation .lrn_btn_drag.lrn_valid:hover,
-.lrn_widget.lrn_clozeassociation .lrn_btn_sort.lrn_valid:hover,
-.lrn_widget.lrn_imageclozeassociation .lrn_btn_drag.lrn_valid:hover,
-.lrn_widget.lrn_imageclozeassociation .lrn_btn_sort.lrn_valid:hover,
-.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_drag.lrn_valid:hover,
-.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_sort.lrn_valid:hover,
-.lrn_widget.lrn_orderlist .lrn_btn_drag.lrn_valid:hover,
-.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_valid:hover,
-.lrn_widget.lrn_classification .lrn_btn_drag.lrn_valid:hover,
-.lrn_widget.lrn_classification .lrn_btn_sort.lrn_valid:hover,
-.lrn_widget.lrn_bowtie .lrn_btn_drag.lrn_valid:hover,
-.lrn_widget.lrn_bowtie .lrn_btn_sort.lrn_valid:hover,
-.lrn_widget.lrn_sortlist .lrn_btn_drag.lrn_valid:hover,
-.lrn_widget.lrn_sortlist .lrn_btn_sort.lrn_valid:hover {
+.lrn_widget.lrn_association .lrn_btn_drag.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_association .lrn_btn_sort.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_clozeassociation .lrn_btn_drag.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_clozeassociation .lrn_btn_sort.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociation .lrn_btn_drag.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociation .lrn_btn_sort.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_drag.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_sort.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_orderlist .lrn_btn_drag.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_classification .lrn_btn_drag.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_classification .lrn_btn_sort.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_bowtie .lrn_btn_drag.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_bowtie .lrn_btn_sort.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_sortlist .lrn_btn_drag.lrn_valid:not([role=group]):hover,
+.lrn_widget.lrn_sortlist .lrn_btn_sort.lrn_valid:not([role=group]):hover {
     background-color: #f7f7a6 !important;
 }
 
@@ -4476,22 +4479,22 @@
     background-color: var(--lrn-questions-validation-background--valid) !important;
 }
 
-.lrn_widget.lrn_association .lrn_btn_drag.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_association .lrn_btn_sort.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_clozeassociation .lrn_btn_drag.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_clozeassociation .lrn_btn_sort.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_imageclozeassociation .lrn_btn_drag.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_imageclozeassociation .lrn_btn_sort.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_drag.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_sort.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_orderlist .lrn_btn_drag.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_classification .lrn_btn_drag.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_classification .lrn_btn_sort.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_bowtie .lrn_btn_drag.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_bowtie .lrn_btn_sort.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_sortlist .lrn_btn_drag.lrn_correct:not([disabled]):hover,
-.lrn_widget.lrn_sortlist .lrn_btn_sort.lrn_correct:not([disabled]):hover {
+.lrn_widget.lrn_association .lrn_btn_drag.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_association .lrn_btn_sort.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_clozeassociation .lrn_btn_drag.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_clozeassociation .lrn_btn_sort.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociation .lrn_btn_drag.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociation .lrn_btn_sort.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_drag.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_sort.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_orderlist .lrn_btn_drag.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_classification .lrn_btn_drag.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_classification .lrn_btn_sort.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_bowtie .lrn_btn_drag.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_bowtie .lrn_btn_sort.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_sortlist .lrn_btn_drag.lrn_correct:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_sortlist .lrn_btn_sort.lrn_correct:not([disabled]):not([role=group]):hover {
     background-color: #b0d6a0 !important;
 }
 
@@ -4534,22 +4537,22 @@
     color: #ffffff;
 }
 
-.lrn_widget.lrn_association .lrn_btn_drag.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_association .lrn_btn_sort.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_clozeassociation .lrn_btn_drag.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_clozeassociation .lrn_btn_sort.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_imageclozeassociation .lrn_btn_drag.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_imageclozeassociation .lrn_btn_sort.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_drag.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_sort.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_orderlist .lrn_btn_drag.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_classification .lrn_btn_drag.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_classification .lrn_btn_sort.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_bowtie .lrn_btn_drag.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_bowtie .lrn_btn_sort.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_sortlist .lrn_btn_drag.lrn_incorrect:not([disabled]):hover,
-.lrn_widget.lrn_sortlist .lrn_btn_sort.lrn_incorrect:not([disabled]):hover {
+.lrn_widget.lrn_association .lrn_btn_drag.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_association .lrn_btn_sort.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_clozeassociation .lrn_btn_drag.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_clozeassociation .lrn_btn_sort.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociation .lrn_btn_drag.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociation .lrn_btn_sort.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_drag.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_btn_sort.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_orderlist .lrn_btn_drag.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_classification .lrn_btn_drag.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_classification .lrn_btn_sort.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_bowtie .lrn_btn_drag.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_bowtie .lrn_btn_sort.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_sortlist .lrn_btn_drag.lrn_incorrect:not([disabled]):not([role=group]):hover,
+.lrn_widget.lrn_sortlist .lrn_btn_sort.lrn_incorrect:not([disabled]):not([role=group]):hover {
     background-color: #f6b1b1 !important;
 }
 
@@ -8920,6 +8923,8 @@ img.lrn-loading-image-hidden {
     display: flex;
     flex-direction: row;
     align-items: flex-start;
+    width: fit-content;
+    max-width: 100%;
     border-radius: 4px;
     padding: .7em .9em;
     margin-top: .6em;
@@ -8931,16 +8936,16 @@ img.lrn-loading-image-hidden {
 .lrn-math-text-alert .lrn-math-text-alert-icon {
     flex: 0 0 auto;
     padding-right: .6em;
-    color: var(--lds-color--red-M900);
+    color: #920707;
+    height: 1.4em;
+    display: flex;
+    align-items: center;
 }
 
-.lrn-math-text-alert .lrn-math-text-alert-icon:before {
-    display: var(--lrn-questions-icon-display--incorrect);
-    content: var(--lrn-questions-icon-content--incorrect);
-    color: var(--lrn-questions-color--incorrect);
-    background: var(--lrn-questions-icon-background--incorrect);
-    width: var(--lrn-questions-icon-width--incorrect);
-    height: var(--lrn-questions-icon-height--incorrect);
+.lrn-math-text-alert .lrn-math-text-alert-icon .lds-icon {
+    width: 1.1428571429em;
+    height: 1.1428571429em;
+    fill: currentColor;
 }
 
 .lrn-math-text-alert .lrn-math-text-alert-content {
@@ -8951,6 +8956,48 @@ img.lrn-loading-image-hidden {
 .lrn-math-text-alert-wrapper.lrn-math-text-alert-docked {
     display: block;
     clear: both;
+}
+
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled)>.lrn_math_editable {
+    position: relative;
+    padding-right: 1.6em;
+}
+
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled)>.lrn_math_editable:after {
+    content: "";
+    position: absolute;
+    right: .35em;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1em;
+    height: 1em;
+    background: url("../../images/exclamation-circle-red.svg") no-repeat center/contain;
+    pointer-events: none;
+}
+
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled) .lrn_bordered_mathinput,
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled) .lrn_bordered_mathinput:hover,
+.lrn.lrn_widget .lrn-clozeformula-input.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled) .lrn_bordered_mathinput.lrn_focused {
+    border-color: var(--lds-color--red-M900);
+}
+
+.lrn.lrn_widget.lrn_multistepmath .lrn_textinput.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled) {
+    outline: 1px solid var(--lds-color--red-M900);
+    outline-offset: 2px;
+    border-radius: 2px;
+    padding-right: 1.6em;
+}
+
+.lrn.lrn_widget.lrn_multistepmath .lrn_textinput.lrn-math-text-invalid:not(.lrn_correct):not(.lrn_incorrect):not(.lrn_valid):not(.lrn_not_attempted):not(.lrn_disabled):after {
+    content: "";
+    position: absolute;
+    right: .35em;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1em;
+    height: 1em;
+    background: url("../../images/exclamation-circle-red.svg") no-repeat center/contain;
+    pointer-events: none;
 }
 
 .lrn .lrn-polygons {
@@ -9006,6 +9053,10 @@ img.lrn-loading-image-hidden {
 
 .lrn-accessibility-label,
 .lrn-gridded .lrn-gridded-accessibility-val,
+.lrn-gridded .lrn-gridded-input-group-description,
+.lrn-gridded .lrn-gridded-radio-instructions,
+.lrn-gridded .lrn-gridded-announcement,
+.lrn-gridded .lrn-gridded-fixed-decimal-label,
 .lrn-accessibility-arialive,
 .lrn-accessibility-label-static,
 .lrn-spokenmath {
@@ -10075,31 +10126,64 @@ img.lrn-loading-image-hidden {
 }
 
 .lrn_widget .lrn_btn_drag[disabled],
+.lrn_widget .lrn_btn_drag[role=group],
 .lrn_widget .lrn_btn_drag.lrn_disabled,
 .lrn_widget .lrn_btn_sort[disabled],
+.lrn_widget .lrn_btn_sort[role=group],
 .lrn_widget .lrn_btn_sort.lrn_disabled {
     -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
     opacity: 1;
 }
 
 .lrn_widget .lrn_btn_drag[disabled],
+.lrn_widget .lrn_btn_drag[role=group],
+.lrn_widget .lrn_btn_drag.lrn_disabled,
+.lrn_widget .lrn_btn_sort[disabled],
+.lrn_widget .lrn_btn_sort[role=group],
+.lrn_widget .lrn_btn_sort.lrn_disabled {
+    cursor: not-allowed !important;
+}
+
+.lrn_widget .lrn_btn_drag[disabled],
 .lrn_widget .lrn_btn_drag[disabled]:hover,
 .lrn_widget .lrn_btn_drag[disabled]:active,
+.lrn_widget .lrn_btn_drag[disabled]:focus,
+.lrn_widget .lrn_btn_drag[disabled]:focus-visible,
 .lrn_widget .lrn_btn_drag[disabled].lrn_hover,
 .lrn_widget .lrn_btn_drag[disabled].lrn_active,
+.lrn_widget .lrn_btn_drag[role=group],
+.lrn_widget .lrn_btn_drag[role=group]:hover,
+.lrn_widget .lrn_btn_drag[role=group]:active,
+.lrn_widget .lrn_btn_drag[role=group]:focus,
+.lrn_widget .lrn_btn_drag[role=group]:focus-visible,
+.lrn_widget .lrn_btn_drag[role=group].lrn_hover,
+.lrn_widget .lrn_btn_drag[role=group].lrn_active,
 .lrn_widget .lrn_btn_drag.lrn_disabled,
 .lrn_widget .lrn_btn_drag.lrn_disabled:hover,
 .lrn_widget .lrn_btn_drag.lrn_disabled:active,
+.lrn_widget .lrn_btn_drag.lrn_disabled:focus,
+.lrn_widget .lrn_btn_drag.lrn_disabled:focus-visible,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_hover,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_active,
 .lrn_widget .lrn_btn_sort[disabled],
 .lrn_widget .lrn_btn_sort[disabled]:hover,
 .lrn_widget .lrn_btn_sort[disabled]:active,
+.lrn_widget .lrn_btn_sort[disabled]:focus,
+.lrn_widget .lrn_btn_sort[disabled]:focus-visible,
 .lrn_widget .lrn_btn_sort[disabled].lrn_hover,
 .lrn_widget .lrn_btn_sort[disabled].lrn_active,
+.lrn_widget .lrn_btn_sort[role=group],
+.lrn_widget .lrn_btn_sort[role=group]:hover,
+.lrn_widget .lrn_btn_sort[role=group]:active,
+.lrn_widget .lrn_btn_sort[role=group]:focus,
+.lrn_widget .lrn_btn_sort[role=group]:focus-visible,
+.lrn_widget .lrn_btn_sort[role=group].lrn_hover,
+.lrn_widget .lrn_btn_sort[role=group].lrn_active,
 .lrn_widget .lrn_btn_sort.lrn_disabled,
 .lrn_widget .lrn_btn_sort.lrn_disabled:hover,
 .lrn_widget .lrn_btn_sort.lrn_disabled:active,
+.lrn_widget .lrn_btn_sort.lrn_disabled:focus,
+.lrn_widget .lrn_btn_sort.lrn_disabled:focus-visible,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_hover,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_active {
     transition: none;
@@ -10108,21 +10192,43 @@ img.lrn-loading-image-hidden {
 .lrn_widget .lrn_btn_drag[disabled] .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_drag[disabled]:hover .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_drag[disabled]:active .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag[disabled]:focus .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag[disabled]:focus-visible .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_drag[disabled].lrn_hover .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_drag[disabled].lrn_active .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag[role=group] .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag[role=group]:hover .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag[role=group]:active .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag[role=group]:focus .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag[role=group]:focus-visible .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag[role=group].lrn_hover .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag[role=group].lrn_active .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_drag.lrn_disabled .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_drag.lrn_disabled:hover .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_drag.lrn_disabled:active .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag.lrn_disabled:focus .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_drag.lrn_disabled:focus-visible .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_hover .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_active .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort[disabled] .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort[disabled]:hover .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort[disabled]:active .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort[disabled]:focus .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort[disabled]:focus-visible .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort[disabled].lrn_hover .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort[disabled].lrn_active .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort[role=group] .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort[role=group]:hover .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort[role=group]:active .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort[role=group]:focus .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort[role=group]:focus-visible .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort[role=group].lrn_hover .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort[role=group].lrn_active .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort.lrn_disabled .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort.lrn_disabled:hover .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort.lrn_disabled:active .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort.lrn_disabled:focus .MathJax_SVG svg>g,
+.lrn_widget .lrn_btn_sort.lrn_disabled:focus-visible .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_hover .MathJax_SVG svg>g,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_active .MathJax_SVG svg>g {
     fill: #333333;
@@ -10132,34 +10238,61 @@ img.lrn-loading-image-hidden {
 .lrn_widget .lrn_btn_drag[disabled],
 .lrn_widget .lrn_btn_drag[disabled]:hover,
 .lrn_widget .lrn_btn_drag[disabled]:active,
+.lrn_widget .lrn_btn_drag[disabled]:focus,
+.lrn_widget .lrn_btn_drag[disabled]:focus-visible,
 .lrn_widget .lrn_btn_drag[disabled].lrn_hover,
 .lrn_widget .lrn_btn_drag[disabled].lrn_active,
+.lrn_widget .lrn_btn_drag[role=group],
+.lrn_widget .lrn_btn_drag[role=group]:hover,
+.lrn_widget .lrn_btn_drag[role=group]:active,
+.lrn_widget .lrn_btn_drag[role=group]:focus,
+.lrn_widget .lrn_btn_drag[role=group]:focus-visible,
+.lrn_widget .lrn_btn_drag[role=group].lrn_hover,
+.lrn_widget .lrn_btn_drag[role=group].lrn_active,
 .lrn_widget .lrn_btn_drag.lrn_disabled,
 .lrn_widget .lrn_btn_drag.lrn_disabled:hover,
 .lrn_widget .lrn_btn_drag.lrn_disabled:active,
+.lrn_widget .lrn_btn_drag.lrn_disabled:focus,
+.lrn_widget .lrn_btn_drag.lrn_disabled:focus-visible,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_hover,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_active,
 .lrn_widget .lrn_btn_sort[disabled],
 .lrn_widget .lrn_btn_sort[disabled]:hover,
 .lrn_widget .lrn_btn_sort[disabled]:active,
+.lrn_widget .lrn_btn_sort[disabled]:focus,
+.lrn_widget .lrn_btn_sort[disabled]:focus-visible,
 .lrn_widget .lrn_btn_sort[disabled].lrn_hover,
 .lrn_widget .lrn_btn_sort[disabled].lrn_active,
+.lrn_widget .lrn_btn_sort[role=group],
+.lrn_widget .lrn_btn_sort[role=group]:hover,
+.lrn_widget .lrn_btn_sort[role=group]:active,
+.lrn_widget .lrn_btn_sort[role=group]:focus,
+.lrn_widget .lrn_btn_sort[role=group]:focus-visible,
+.lrn_widget .lrn_btn_sort[role=group].lrn_hover,
+.lrn_widget .lrn_btn_sort[role=group].lrn_active,
 .lrn_widget .lrn_btn_sort.lrn_disabled,
 .lrn_widget .lrn_btn_sort.lrn_disabled:hover,
 .lrn_widget .lrn_btn_sort.lrn_disabled:active,
+.lrn_widget .lrn_btn_sort.lrn_disabled:focus,
+.lrn_widget .lrn_btn_sort.lrn_disabled:focus-visible,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_hover,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_active {
     background-color: #ffffff;
     color: #333333;
     box-shadow: inset 0 0 0 1px #939393;
+    outline: none;
 }
 
 .lrn_widget .lrn_btn_drag[disabled].lrn_correct,
 .lrn_widget .lrn_btn_drag[disabled].lrn_incorrect,
+.lrn_widget .lrn_btn_drag[role=group].lrn_correct,
+.lrn_widget .lrn_btn_drag[role=group].lrn_incorrect,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_correct,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_incorrect,
 .lrn_widget .lrn_btn_sort[disabled].lrn_correct,
 .lrn_widget .lrn_btn_sort[disabled].lrn_incorrect,
+.lrn_widget .lrn_btn_sort[role=group].lrn_correct,
+.lrn_widget .lrn_btn_sort[role=group].lrn_incorrect,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_correct,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_incorrect {
     box-shadow: none;
@@ -10167,10 +10300,14 @@ img.lrn-loading-image-hidden {
 
 .lrn_widget .lrn_btn_drag[disabled].lrn_correct:focus,
 .lrn_widget .lrn_btn_drag[disabled].lrn_incorrect:focus,
+.lrn_widget .lrn_btn_drag[role=group].lrn_correct:focus,
+.lrn_widget .lrn_btn_drag[role=group].lrn_incorrect:focus,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_correct:focus,
 .lrn_widget .lrn_btn_drag.lrn_disabled.lrn_incorrect:focus,
 .lrn_widget .lrn_btn_sort[disabled].lrn_correct:focus,
 .lrn_widget .lrn_btn_sort[disabled].lrn_incorrect:focus,
+.lrn_widget .lrn_btn_sort[role=group].lrn_correct:focus,
+.lrn_widget .lrn_btn_sort[role=group].lrn_incorrect:focus,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_correct:focus,
 .lrn_widget .lrn_btn_sort.lrn_disabled.lrn_incorrect:focus {
     box-shadow: none !important;
@@ -10185,6 +10322,60 @@ img.lrn-loading-image-hidden {
 
 .lrn_widget .lrn_btn_drag {
     box-shadow: inset 0 0 0 1px #939393;
+}
+
+.lrn_widget .lrn_btn_drag[role=group].lrn_correct:after,
+.lrn_widget .lrn_btn_drag[role=group].lrn_incorrect:after,
+.lrn_widget .lrn_btn_sort[role=group].lrn_correct:after,
+.lrn_widget .lrn_btn_sort[role=group].lrn_incorrect:after {
+    content: none !important;
+}
+
+.lrn_widget .lrn_btn_drag.lrn_correct .lrn-dragdrop-answer-icon,
+.lrn_widget .lrn_btn_drag.lrn_incorrect .lrn-dragdrop-answer-icon,
+.lrn_widget .lrn_btn_sort.lrn_correct .lrn-dragdrop-answer-icon,
+.lrn_widget .lrn_btn_sort.lrn_incorrect .lrn-dragdrop-answer-icon {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.lrn_widget .lrn_btn_drag.lrn_correct .lrn-dragdrop-answer-icon:after,
+.lrn_widget .lrn_btn_drag.lrn_incorrect .lrn-dragdrop-answer-icon:after,
+.lrn_widget .lrn_btn_sort.lrn_correct .lrn-dragdrop-answer-icon:after,
+.lrn_widget .lrn_btn_sort.lrn_incorrect .lrn-dragdrop-answer-icon:after {
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    -moz-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    right: .4em;
+}
+
+.lrn_widget .lrn_btn_drag.lrn_correct .lrn-dragdrop-answer-icon:after,
+.lrn_widget .lrn_btn_sort.lrn_correct .lrn-dragdrop-answer-icon:after {
+    display: var(--lrn-questions-icon-display--correct);
+    content: var(--lrn-questions-icon-content--correct);
+    color: var(--lrn-questions-color--correct);
+    background: var(--lrn-questions-icon-background--correct);
+    width: var(--lrn-questions-icon-width--correct);
+    height: var(--lrn-questions-icon-height--correct);
+    color: var(--lds-color--green-D500);
+}
+
+.lrn_widget .lrn_btn_drag.lrn_incorrect .lrn-dragdrop-answer-icon:after,
+.lrn_widget .lrn_btn_sort.lrn_incorrect .lrn-dragdrop-answer-icon:after {
+    display: var(--lrn-questions-icon-display--incorrect);
+    content: var(--lrn-questions-icon-content--incorrect);
+    color: var(--lrn-questions-color--incorrect);
+    background: var(--lrn-questions-icon-background--incorrect);
+    width: var(--lrn-questions-icon-width--incorrect);
+    height: var(--lrn-questions-icon-height--incorrect);
+    color: var(--lds-color--red-M900);
 }
 
 .lrn_widget .lrn_non_list .lrn_drag_shadow {
@@ -13844,6 +14035,10 @@ img.lrn-loading-image-hidden {
     top: 38px;
 }
 
+.lrn-cloze-select-portal.lds-react-select__menu-portal {
+    height: auto;
+}
+
 .lrn-cloze-select-portal .lds-react-select__menu {
     color: #4d4d4d;
     border: 1px solid #939393;
@@ -16937,28 +17132,37 @@ img.lrn-loading-image-hidden {
     transition: none;
 }
 
-.lrn-gridded .lrn-gridded-input-wrapper .lrn-gridded-input:not(:last-of-type):focus:not(:disabled),
 .lrn-gridded .lrn-gridded-input-wrapper .lrn-gridded-input:not(:last-of-type):active:not(:disabled) {
     border: 1px solid var(--lds-color--blue-M900);
     transition: border .25s ease;
 }
 
+.lrn-gridded .lrn-gridded-input-wrapper .lrn-gridded-input:not(:disabled):focus {
+    border: 2px solid var(--lds-color--blue-M900);
+}
+
 .lrn-gridded .lrn-gridded-table {
+    display: inline-flex;
+    vertical-align: top;
     background: #f0f0f0;
     border: #cccccc 1px solid;
 }
 
-.lrn-gridded .lrn-gridded-table .lrn-gridded-td {
-    height: 2.7142857143em;
+.lrn-gridded .lrn-gridded-table .lrn-gridded-column {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
     width: 2.8571428571em;
 }
 
-.lrn-gridded .lrn-gridded-table .lrn-gridded-td:not(:last-of-type) {
+.lrn-gridded .lrn-gridded-table .lrn-gridded-column:not(:last-of-type) {
     border-right: 1px solid #cccccc;
 }
 
-.lrn-gridded .lrn-gridded-table .lrn-gridded-td:last-of-type {
-    min-width: 2.9285714286em;
+.lrn-gridded .lrn-gridded-table .lrn-gridded-td {
+    display: flex;
+    align-items: center;
+    height: 2.7142857143em;
 }
 
 .lrn-gridded .lrn-gridded-label {
@@ -16980,7 +17184,14 @@ img.lrn-loading-image-hidden {
 }
 
 .lrn-gridded .lrn-gridded-label .lrn-gridded-radio {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
 }
 
 .lrn-gridded .lrn-gridded-label.lrn-gridded-checked {
@@ -16992,18 +17203,16 @@ img.lrn-loading-image-hidden {
     color: #ffffff;
 }
 
-.lrn-gridded .lrn-gridded-label.lrn-gridded-checked:focus,
-.lrn-gridded .lrn-gridded-label.lrn-gridded-checked:active {
-    box-shadow: inset 0 0 0 1px dimgray, inset 0 0 0 2px #ffffff;
+.lrn-gridded .lrn-gridded-label.lrn-gridded-checked:focus-within {
+    box-shadow: inset 0 0 0 2px dimgray, inset 0 0 0 3px #ffffff;
 }
 
 .lrn-gridded .lrn-gridded-label:hover {
     box-shadow: 0 0 0 2px #333333;
 }
 
-.lrn-gridded .lrn-gridded-label:focus,
-.lrn-gridded .lrn-gridded-label:active {
-    box-shadow: inset 0 0 0 1px #ffffff, inset 0 0 0 2px var(--lds-color--blue-M900);
+.lrn-gridded .lrn-gridded-label:focus-within {
+    box-shadow: inset 0 0 0 2px var(--lds-color--blue-M900);
     outline: none;
 }
 
@@ -17011,8 +17220,7 @@ img.lrn-loading-image-hidden {
     cursor: not-allowed;
 }
 
-.lrn-gridded .lrn-gridded-label.lrn-disabled:focus,
-.lrn-gridded .lrn-gridded-label.lrn-disabled:active,
+.lrn-gridded .lrn-gridded-label.lrn-disabled:focus-within,
 .lrn-gridded .lrn-gridded-label.lrn-disabled:hover {
     border: 1px solid #cccccc;
     box-shadow: none;
@@ -17576,6 +17784,27 @@ img.lrn-loading-image-hidden {
     display: table-cell;
     vertical-align: middle;
     transform: none;
+    font-size: .7142857143em;
+}
+
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_response_input .lrn_dropzones_container .lrn_imagecloze_response .lrn_response_container .lrn_btn_drag.lrn_incorrect .lrn-dragdrop-answer-icon,
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_response_input .lrn_dropzones_container .lrn_imagecloze_response .lrn_response_container .lrn_btn_drag.lrn_correct .lrn-dragdrop-answer-icon {
+    position: static;
+    display: table-cell;
+    vertical-align: middle;
+    width: auto;
+    height: auto;
+    pointer-events: auto;
+}
+
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_response_input .lrn_dropzones_container .lrn_imagecloze_response .lrn_response_container .lrn_btn_drag.lrn_incorrect .lrn-dragdrop-answer-icon:after,
+.lrn_widget.lrn_imageclozeassociationV2 .lrn_response_input .lrn_dropzones_container .lrn_imagecloze_response .lrn_response_container .lrn_btn_drag.lrn_correct .lrn-dragdrop-answer-icon:after {
+    position: static;
+    top: auto;
+    right: auto;
+    -webkit-transform: none;
+    transform: none;
+    vertical-align: middle;
     font-size: .7142857143em;
 }
 
@@ -20848,6 +21077,24 @@ img.lrn-loading-image-hidden {
     position: relative;
 }
 
+.lrn_widget.lrn_numberline .lrn-numberline-response-pool {
+    position: absolute;
+    top: var(--pool-area-top);
+    right: 0;
+    bottom: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+.lrn_widget.lrn_numberline .lrn-numberline-response-pool>* {
+    pointer-events: auto;
+}
+
+.lrn_widget.lrn_numberline .lrn-numberline-response-pool:focus-visible {
+    outline: 2px solid #1877b1;
+    outline-offset: -2px;
+}
+
 .lrn_widget.lrn_numberline .lrn_btn_arrow .lrn-numberline-fraction {
     display: inline-block;
     margin-right: 2px;
@@ -20875,6 +21122,86 @@ img.lrn-loading-image-hidden {
     color: #000000 !important;
 }
 
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 12px 7px 13px;
+    border-radius: 3px;
+    line-height: 1.125;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_suggested):after {
+    bottom: -9px;
+    border-width: 8px 8px 0 8px;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response .lrn-numberline-response-handle {
+    display: flex;
+    flex-shrink: 0;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response .lrn-numberline-response-handle svg {
+    fill: currentColor;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested) {
+    --lrn-numberline-arrow-color: #939393;
+    border-color: #939393;
+    background-color: #ffffff;
+    color: #333333 !important;
+    box-shadow: none;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested):after {
+    border-top-color: var(--lrn-numberline-arrow-color);
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested) hr {
+    border-color: #333333;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested):hover {
+    border-color: #333333;
+    box-shadow: inset 0 0 0 1px #333333;
+    color: #333333 !important;
+    --lrn-numberline-arrow-color: #41474f;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested).lrn_grabbed,
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested).lrn_active,
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested):active {
+    border-color: dimgray;
+    background-color: dimgray;
+    box-shadow: none;
+    color: #ffffff !important;
+    --lrn-numberline-arrow-color: #696969;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested).lrn_grabbed hr,
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested).lrn_active hr,
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:not(.lrn_correct,.lrn_incorrect,.lrn_suggested):active hr {
+    border-color: #ffffff;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response.lrn-numberline-response:focus-visible {
+    outline: none;
+    box-shadow: inset 0 0 0 2px #ffffff, inset 0 0 0 4px #1877b1;
+}
+
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response.lrn-numberline-response.lrn_grabbed:focus-visible {
+    box-shadow: inset 0 0 0 2px dimgray, inset 0 0 0 4px #ffffff;
+}
+
+.lrn_widget.lrn_numberline .jxgbox:focus-visible .lrn_btn_arrow.lrn-numberline-response.lrn_grabbed {
+    box-shadow: inset 0 0 0 2px dimgray, inset 0 0 0 4px #ffffff;
+}
+
 .lrn_widget.lrn_numberline .lrn_suggested.lrn_btn_arrow:before,
 .lrn_widget.lrn_numberline .lrn_correct.lrn_btn_arrow:before,
 .lrn_widget.lrn_numberline .lrn_incorrect.lrn_btn_arrow:before {
@@ -20890,6 +21217,7 @@ img.lrn-loading-image-hidden {
     background-image: none;
     background-color: var(--lds-color--green-L300);
     padding-right: 1.8em;
+    --lrn-numberline-arrow-color: #4a700a;
 }
 
 .lrn_widget.lrn_numberline .lrn_correct.lrn_btn_arrow:after {
@@ -20910,6 +21238,7 @@ img.lrn-loading-image-hidden {
     background-image: none;
     background-color: var(--lds-color--red-L300);
     padding-right: 1.8em;
+    --lrn-numberline-arrow-color: #dd002f;
 }
 
 .lrn_widget.lrn_numberline .lrn_incorrect.lrn_btn_arrow:after {
@@ -20944,6 +21273,13 @@ img.lrn-loading-image-hidden {
     content: var(--lrn-questions-icon-content--valid);
 }
 
+.lrn_widget.lrn_numberline .lrn_btn_arrow.lrn-numberline-response.lrn-numberline-response--below:after {
+    top: -9px;
+    bottom: auto;
+    border-width: 0 8px 8px 8px;
+    border-color: rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) var(--lrn-numberline-arrow-color, #939393);
+}
+
 .lrn_widget.lrn_numberline .lrn_jxg_labeltext {
     text-align: center;
     opacity: 1 !important;
@@ -20961,6 +21297,10 @@ img.lrn-loading-image-hidden {
     width: 100%;
     padding-left: 20px;
     padding-right: 20px;
+}
+
+.lrn_widget.lrn_numberline .lrn_readonly .lrn_btn_arrow.lrn-numberline-response .lrn-numberline-response-handle {
+    display: none;
 }
 
 .lrn_widget.lrn_numberline .lrn_readonly .lrn_btn_arrow {
@@ -21234,11 +21574,13 @@ img.lrn-loading-image-hidden {
     box-shadow: inset 0 0 0 2px #333333;
 }
 
-.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_button:hover[disabled] {
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_button:hover[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_button:hover[role=group] {
     box-shadow: inset 0 0 0 1px #939393;
 }
 
-.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_list:hover[disabled] {
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_list:hover[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_list:hover[role=group] {
     box-shadow: none;
 }
 
@@ -21260,9 +21602,13 @@ img.lrn-loading-image-hidden {
 }
 
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline_block:hover:hover[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline_block:hover:hover[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline_block.lrn_hover:hover[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline_block.lrn_hover:hover[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline:hover:hover[disabled],
-.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline.lrn_hover:hover[disabled] {
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline:hover:hover[role=group],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline.lrn_hover:hover[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline.lrn_hover:hover[role=group] {
     background-color: rgba(0, 0, 0, 0);
 }
 
@@ -21288,11 +21634,17 @@ img.lrn-loading-image-hidden {
 }
 
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline:active:active[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline:active:active[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline.lrn_active:active[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline.lrn_active:active[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline_block:active:active[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline_block:active:active[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline_block.lrn_active:active[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_inline_block.lrn_active:active[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_list:active:active[disabled],
-.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_list.lrn_active:active[disabled] {
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_list:active:active[role=group],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_list.lrn_active:active[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_list.lrn_active:active[role=group] {
     background-color: rgba(0, 0, 0, 0);
 }
 
@@ -21338,16 +21690,24 @@ img.lrn-loading-image-hidden {
 }
 
 .lrn_widget.lrn_orderlist .lrn_btn_sort:focus.lrn_inline:focus[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort:focus.lrn_inline:focus[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort:focus.lrn_inline_block:focus[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort:focus.lrn_inline_block:focus[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort:focus.lrn_list:focus[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort:focus.lrn_list:focus[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_inline:focus[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_inline:focus[role=group],
 .lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_inline_block:focus[disabled],
-.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_list:focus[disabled] {
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_inline_block:focus[role=group],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_list:focus[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_list:focus[role=group] {
     box-shadow: none;
 }
 
 .lrn_widget.lrn_orderlist .lrn_btn_sort:focus.lrn_button:focus[disabled],
-.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_button:focus[disabled] {
+.lrn_widget.lrn_orderlist .lrn_btn_sort:focus.lrn_button:focus[role=group],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_button:focus[disabled],
+.lrn_widget.lrn_orderlist .lrn_btn_sort.lrn_focus.lrn_button:focus[role=group] {
     box-shadow: inset 0 0 0 1px #939393;
 }
 

@@ -5105,6 +5105,26 @@ svg.react-flow__connectionline {
     pointer-events: none;
 }
 
+.lrn-author .lrn-author-ui .lrn-author-input-wrapper-with-end-icon {
+    position: relative;
+}
+
+.lrn-author .lrn-author-ui .lrn-author-input-wrapper-with-end-icon input {
+    padding-right: 2.5em;
+}
+
+.lrn-author .lrn-author-ui .lrn-author-input-end-icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 2.5em;
+    pointer-events: none;
+}
+
 .lrn-author .lrn-author-ui .lrn-author-form-section-header {
     font-weight: bold;
     margin-bottom: .8571428571em;
@@ -5290,7 +5310,7 @@ svg.react-flow__connectionline {
     padding-left: .7142857143em;
     padding-bottom: .4285714286em;
     display: block;
-    color: #939393;
+    color: var(--lds-color--grey-D500);
 }
 
 .lrn-author .lrn-author-ui .lrn-author-tool-panel-itembank-list .lrn-author-item-bank-list-wrapper .lrn-author-item-bank-list-select .lrn-author-item-bank-list-popup .lrn-author-item-bank-list-item {
@@ -8223,7 +8243,7 @@ svg.react-flow__connectionline {
 
 .lrn-author .lrn-author-ui .lrn-author-activity-edit [data-tab-content=details] .lrn-author-row-wrapper .lrn-author-row-button:hover,
 .lrn-author .lrn-author-ui .lrn-author-activity-edit [data-tab-content=settings] .lrn-author-row-wrapper .lrn-author-row-button:hover {
-    background-color: #eaeaea;
+    background-color: #f7f7f7;
 }
 
 .lrn-author .lrn-author-ui .lrn-author-activity-edit [data-tab-content=details] .lrn-author-row-wrapper .lrn-author-row-button:hover label,
@@ -12937,6 +12957,23 @@ svg.react-flow__connectionline {
 .lrn-author.lrn-author-root .lrn-author-api-react-container .lrn-author-item-settings .lrn-author-action-builder-input-delay .lrn-author-form-control,
 .lrn-author.lrn-author-root .lrn-author-api-react-container .lrn-author-activity-labels .lrn-author-action-builder-input-delay .lrn-author-form-control {
     width: 100px;
+}
+
+.lrn-author.lrn-author-root .lrn-author-api-react-container .lrn-author-item-settings .lrn-author-action-builder-input-invalid .lrn-author-form-control,
+.lrn-author.lrn-author-root .lrn-author-api-react-container .lrn-author-activity-labels .lrn-author-action-builder-input-invalid .lrn-author-form-control {
+    border-color: var(--lds-color--red-M900);
+}
+
+.lrn-author.lrn-author-root .lrn-author-api-react-container .lrn-author-item-settings .lrn-author-action-builder-input-invalid-icon,
+.lrn-author.lrn-author-root .lrn-author-api-react-container .lrn-author-activity-labels .lrn-author-action-builder-input-invalid-icon {
+    color: var(--lds-color--red-M900);
+}
+
+.lrn-author.lrn-author-root .lrn-author-api-react-container .lrn-author-item-settings .lrn-author-action-builder-step-error-msg,
+.lrn-author.lrn-author-root .lrn-author-api-react-container .lrn-author-activity-labels .lrn-author-action-builder-step-error-msg {
+    margin: 0;
+    font-size: var(--lds-font-size--100);
+    color: var(--lds-color--red-M900);
 }
 
 .lrn-author.lrn-author-root .lrn-author-api-react-container .lrn-author-item-settings .lrn-author-action-builder-step-title,
